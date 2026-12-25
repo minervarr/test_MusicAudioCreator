@@ -1,0 +1,10 @@
+# COMPLETA MEDIDA: Lacrimosa v1-fiel, DSD64, orden 7, ceros 20k, max|H| 1.40, ganancia constante 0.650 (-3.74 dB)
+# se modulan los 112 M bits de cada canal; el espectro se mide en 1 de cada 4 trozos de 2^20 bits (25 por ciento)
+canal L: completo en 207 s de calculo; max|s| 1.0
+   senal 0-20k -18.2 dB | ruido 0-20k -138.6 dB | 20-50k -54.2 dB | 50-100k -26.5 dB | SNR 0-20k (promedio) 120.4 dB
+   SNR por ventana de 0,37 s (27 ventanas): minimo 100.7, mediana 119.9, maximo 124.7 dB
+   peor ventana: a los 20.8 s, senal -41.7 dB, ruido -142.5 dB
+canal R: completo en 208 s de calculo; max|s| 1.0
+   senal 0-20k -17.0 dB | ruido 0-20k -139.0 dB | 20-50k -54.1 dB | 50-100k -26.3 dB | SNR 0-20k (promedio) 121.9 dB
+   SNR por ventana de 0,37 s (27 ventanas): minimo 105.9, mediana 120.7, maximo 126.7 dB
+   peor ventana: a los 20.8 s, senal -33.1 dB, ruido -139.0 dB

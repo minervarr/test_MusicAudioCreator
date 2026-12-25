@@ -1,0 +1,18 @@
+# (los tiempos de caida de la primera version estaban sumados con 29,7 s de mas; corregido restandolos)
+# SONDA MEDIDA: Lacrimosa v1-fiel, DSD64, orden 7, ceros 20k, desde 29,7 s hasta el final (10 s, 28 M bits), ambos canales
+ganancia 1.00 (+0.0 dB) max|H| 1.50: L:CAE en 32.578 s R:CAE en 32.578 s | max|s| 54.5 56.9
+ganancia 1.00 (+0.0 dB) max|H| 1.40: L:CAE en 36.358 s R:CAE en 33.855 s | max|s| 55.2 58.0
+ganancia 1.00 (+0.0 dB) max|H| 1.30: L:CAE en 37.592 s R:CAE en 37.592 s | max|s| 58.2 58.8
+ganancia 1.00 (+0.0 dB) max|H| 1.20: L:CAE en 38.823 s R:CAE en 38.823 s | max|s| 55.9 58.2
+ganancia 0.80 (-1.9 dB) max|H| 1.50: L:CAE en 36.358 s R:CAE en 36.360 s | max|s| 55.7 58.1
+ganancia 0.80 (-1.9 dB) max|H| 1.40: L:CAE en 38.823 s R:CAE en 38.823 s | max|s| 46.3 52.8
+ganancia 0.80 (-1.9 dB) max|H| 1.30: L:ok R:ok | max|s| 1.0 1.0
+ganancia 0.80 (-1.9 dB) max|H| 1.20: L:ok R:ok | max|s| 0.9 0.9
+ganancia 0.65 (-3.7 dB) max|H| 1.50: L:CAE en 38.823 s R:ok | max|s| 58.1 1.4
+ganancia 0.65 (-3.7 dB) max|H| 1.40: L:ok R:ok | max|s| 1.0 1.1
+ganancia 0.65 (-3.7 dB) max|H| 1.30: L:ok R:ok | max|s| 0.9 0.9
+ganancia 0.65 (-3.7 dB) max|H| 1.20: L:ok R:ok | max|s| 0.8 0.8
+ganancia 0.50 (-6.0 dB) max|H| 1.50: L:ok R:ok | max|s| 1.1 1.1
+ganancia 0.50 (-6.0 dB) max|H| 1.40: L:ok R:ok | max|s| 0.9 1.0
+ganancia 0.50 (-6.0 dB) max|H| 1.30: L:ok R:ok | max|s| 0.8 0.8
+ganancia 0.50 (-6.0 dB) max|H| 1.20: L:ok R:ok | max|s| 0.7 0.7

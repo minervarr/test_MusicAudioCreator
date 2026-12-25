@@ -1,0 +1,6 @@
+NAVA 1
+# Oraculo del organo digital (docs/26): valores de referencia en tests/data/oraculo_organo.txt (instrumentos/organo/oraculo.py)
+organo inicio=0 duracion=1/2 frecuencia=440 volumen=-6 posicion=-0.3 registros=principal:8,flauta:4:-6>-20,tapada:16:-inf>0,lengueta:8/3:-12:0.7 ataque=1/20 liberacion=1/10
+organo inicio=1/4 duracion=3/10 frecuencia=1309/3 volumen=-9 posicion=0.5 registros=lengueta:8,flauta:1/4:-3
+expresion inicio=1/8 fin=3/8 desde=-12 hasta=0
+expresion inicio=1/2 fin=9/16 desde=-6 hasta=-3

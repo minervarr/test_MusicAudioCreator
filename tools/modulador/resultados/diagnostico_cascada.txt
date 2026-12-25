@@ -1,0 +1,8 @@
+# DIAGNOSTICO MEDIDO: amp 0,5, entrada por punto, bits de parametros_medida
+DSD64 orden 7 ceros 20k: directa inestable en None, cascada en None, primer bit distinto 880
+DSD256 orden 7 ceros 20k: directa inestable en 1650765, cascada en None, primer bit distinto 309
+DSD256 orden 7 ceros 50k: directa inestable en 1494784, cascada en 370409, primer bit distinto 885
+DSD256 orden 9 ceros 20k: directa inestable en 330234, cascada en 148936, primer bit distinto 168
+DSD512 orden 7 ceros 20k: directa inestable en 1558099, cascada en 2807873, primer bit distinto 358
+DSD512 orden 9 ceros 100k: directa inestable en 206519, cascada en 407451, primer bit distinto 176
+DSD128 orden 9 ceros 20k: directa inestable en 137247, cascada en 364168, primer bit distinto 184

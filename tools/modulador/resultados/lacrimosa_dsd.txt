@@ -1,0 +1,20 @@
+# MEDIDO (fase 2, 2026-12-17T05:19:03Z): v1-fiel exportada con 'nava exportar' (C++), canal izquierdo, orden 7, max|H| 1.4, nucleo B-spline 3
+# DSD128, ganancia constante declarada -4.0 dB (el lazo cae sin ella; ver v1.informe.txt)
+# v1.dsd128.dsf: 5644800 Hz; ventanas de 524288 bits, nseg 16384; ganancia declarada -4.0 dB; dB re seno de amplitud 1
+desde_s  senal_0-20k  err_0-20k err_20-50k err_50-100k  SNR_0-20k
+1             -23.5     -182.6      -99.3      -51.9      159.2
+3             -19.3     -182.0      -99.2      -51.9      162.6
+8             -18.9     -182.1      -99.0      -51.7      163.1
+16            -17.0     -182.6      -99.4      -51.7      165.6
+24            -17.0     -183.2      -99.2      -51.7      166.2
+30            -20.7     -183.2      -99.4      -52.0      162.5
+34            -15.3     -181.5      -98.7      -51.4      166.2
+38            -13.1     -179.8      -98.9      -51.5      166.7
+
+# DSD64, ganancia declarada -3.5 dB
+# v1.dsd64.dsf: 2822400 Hz; ventanas de 262144 bits, nseg 8192; ganancia declarada -3.5 dB; dB re seno de amplitud 1
+desde_s  senal_0-20k  err_0-20k err_20-50k err_50-100k  SNR_0-20k
+3             -18.8     -137.1      -53.6      -26.1      118.3
+16            -16.5     -137.7      -53.3      -26.1      121.2
+30            -20.2     -138.4      -53.7      -26.7      118.2
+38            -12.6     -136.1      -53.4      -25.9      123.5

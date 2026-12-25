@@ -1,0 +1,29 @@
+# RECEPTOR AMPLIO MEDIDO: seno 1 kHz amp 0.50, max|H|=1,5, ruido acumulado 0-B (dB re seno unidad) y SNR
+DSD64   orden 5 ceros opt 20 kHz       0-20 k: -126 dB (SNR 120) | 0-100 k: -33 dB (SNR 27) | 0-300 k: -14 dB (SNR 8) | 0-1000 k: -0 dB (SNR -6) | 0-1411.2 k: 2 dB (SNR -8)
+DSD64   orden 5 ceros opt 100 kHz      0-20 k: -62 dB (SNR 56) | 0-100 k: -52 dB (SNR 46) | 0-300 k: -17 dB (SNR 11) | 0-1000 k: -1 dB (SNR -5) | 0-1411.2 k: 2 dB (SNR -8)
+DSD64   orden 5 ceros opt 300 kHz      INESTABLE
+DSD64   orden 5 ceros opt 706 kHz      INESTABLE
+DSD64   orden 7 ceros opt 20 kHz       0-20 k: -148 dB (SNR 142) | 0-100 k: -25 dB (SNR 19) | 0-300 k: -14 dB (SNR 8) | 0-1000 k: -1 dB (SNR -6) | 0-1411.2 k: 2 dB (SNR -8)
+DSD64   orden 7 ceros opt 100 kHz      0-20 k: -55 dB (SNR 49) | 0-100 k: -49 dB (SNR 43) | 0-300 k: -18 dB (SNR 12) | 0-1000 k: -1 dB (SNR -5) | 0-1411.2 k: 2 dB (SNR -8)
+DSD64   orden 7 ceros opt 300 kHz      INESTABLE
+DSD64   orden 7 ceros opt 706 kHz      INESTABLE
+DSD128  orden 5 ceros opt 20 kHz       0-20 k: -159 dB (SNR 153) | 0-100 k: -66 dB (SNR 60) | 0-300 k: -23 dB (SNR 17) | 0-1000 k: -9 dB (SNR 3) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 5 ceros opt 100 kHz      0-20 k: -93 dB (SNR 87) | 0-100 k: -83 dB (SNR 77) | 0-300 k: -25 dB (SNR 18) | 0-1000 k: -9 dB (SNR 3) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 5 ceros opt 300 kHz      0-20 k: -56 dB (SNR 50) | 0-100 k: -39 dB (SNR 33) | 0-300 k: -36 dB (SNR 30) | 0-1000 k: -12 dB (SNR 6) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 5 ceros opt 1411 kHz     INESTABLE
+DSD128  orden 7 ceros opt 20 kHz       0-20 k: -192 dB (SNR 186) | 0-100 k: -61 dB (SNR 55) | 0-300 k: -20 dB (SNR 14) | 0-1000 k: -8 dB (SNR 2) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 7 ceros opt 100 kHz      0-20 k: -98 dB (SNR 92) | 0-100 k: -90 dB (SNR 84) | 0-300 k: -23 dB (SNR 17) | 0-1000 k: -9 dB (SNR 3) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 7 ceros opt 300 kHz      0-20 k: -43 dB (SNR 37) | 0-100 k: -30 dB (SNR 24) | 0-300 k: -28 dB (SNR 22) | 0-1000 k: -13 dB (SNR 7) | 0-2822.4 k: 2 dB (SNR -8)
+DSD128  orden 7 ceros opt 1411 kHz     INESTABLE
+DSD256  orden 5 ceros opt 20 kHz       0-20 k: -191 dB (SNR 185) | 0-100 k: -99 dB (SNR 93) | 0-300 k: -46 dB (SNR 40) | 0-1000 k: -16 dB (SNR 10) | 0-5644.8 k: 2 dB (SNR -8)
+DSD256  orden 5 ceros opt 100 kHz      0-20 k: -126 dB (SNR 120) | 0-100 k: -116 dB (SNR 110) | 0-300 k: -47 dB (SNR 41) | 0-1000 k: -17 dB (SNR 10) | 0-5644.8 k: 2 dB (SNR -8)
+DSD256  orden 5 ceros opt 300 kHz      0-20 k: -88 dB (SNR 82) | 0-100 k: -71 dB (SNR 65) | 0-300 k: -65 dB (SNR 59) | 0-1000 k: -18 dB (SNR 12) | 0-5644.8 k: 2 dB (SNR -8)
+DSD256  orden 5 ceros opt 2822 kHz     INESTABLE
+DSD256  orden 7 ceros opt 20 kHz       INESTABLE
+DSD256  orden 7 ceros opt 100 kHz      0-20 k: -143 dB (SNR 137) | 0-100 k: -135 dB (SNR 128) | 0-300 k: -36 dB (SNR 30) | 0-1000 k: -16 dB (SNR 10) | 0-5644.8 k: 2 dB (SNR -8)
+DSD256  orden 7 ceros opt 300 kHz      0-20 k: -85 dB (SNR 79) | 0-100 k: -70 dB (SNR 64) | 0-300 k: -65 dB (SNR 59) | 0-1000 k: -19 dB (SNR 13) | 0-5644.8 k: 2 dB (SNR -8)
+DSD256  orden 7 ceros opt 2822 kHz     INESTABLE
+
+real	0m18.936s
+user	0m0.073s
+sys	0m0.014s

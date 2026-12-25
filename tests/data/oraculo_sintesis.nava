@@ -1,0 +1,13 @@
+NAVA 1
+# Tonos de prueba del oraculo de la sintesis en doble-doble. Generado por tools/oraculo_sintesis.py; no editar.
+unidad 1
+tono inicio=1/3 duracion=2/3 frecuencia=220.5 volumen=-7.25 posicion=0.3
+     onda=sierra unison=3 desafinacion=11 sub=0.8 filtro=pasabajos corte=900 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3
+tono inicio=0 duracion=1/2 frecuencia=330 volumen=-12 posicion=-0.5
+     onda=cuadrada ancho=0.4 unison=2 desafinacion=7 filtro=pasabanda corte=1500 resonancia=2.5 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 lfo=volumen:3:2 lfo=posicion:2:0.4 envolvente=1/8,1/8,0.85,1/3
+tono inicio=1/10 duracion=3/5 frecuencia=165 volumen=-9 posicion=0.8
+     onda=triangular filtro=pasaaltos corte=300 resonancia=0.9 curva=tono:1/10,1/5,0.3,1/4:50 lfo=tono:3:12:triangular envolvente=1/20,1/10,0.7,1/5
+tono inicio=1 duracion=1/4 frecuencia=440 volumen=-6 posicion=0
+     onda=senoidal sub=0.5 envolvente=1/50,1/20,0.8,1/10
+tono inicio=1/2 duracion=1/2 frecuencia=147 volumen=-10 posicion=-0.2
+     onda=sierra unison=5 desafinacion=23 lfo=tono:6:30:cuadrada lfo=corte:2:0.7:sierra filtro=pasabajos corte=2000 resonancia=3 envolvente=1/30,1/10,0.9,1/6

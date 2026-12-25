@@ -1,0 +1,28 @@
+# ESTABILIDAD LARGA MEDIDA: DSD64, ceros optimizados 20k, 2^24 bits (5.9 s de audio), tipos ['t3', 't13', 't61', 't173', 'dos', 'dc']
+# celda = tipos que cayeron / 6 (primer bit de caida)
+# (nota: las etiquetas de max|H| se corrigieron a mano: primero 1,45 y luego 1,40 en cada orden; el formato de la primera version redondeaba)
+orden  max|H| amp   caen     detalle (tipo:bit)
+5      1.45  0.50  0/6      todos ok
+5      1.45  0.55  0/6      todos ok
+5      1.45  0.60  1/6      dc:16194469
+5      1.45  0.65  4/6      t3:35854 t13:52362 t61:265847 dc:33987
+5      1.40  0.50  0/6      todos ok
+5      1.40  0.55  0/6      todos ok
+5      1.40  0.60  0/6      todos ok
+5      1.40  0.65  0/6      todos ok
+7      1.45  0.50  0/6      todos ok
+7      1.45  0.55  0/6      todos ok
+7      1.45  0.60  4/6      t3:166886 t13:309489 t61:538188 dc:12271
+7      1.45  0.65  6/6      t3:2438 t13:3314 t61:10918 t173:95843 dos:595615 dc:1400
+7      1.40  0.50  0/6      todos ok
+7      1.40  0.55  0/6      todos ok
+7      1.40  0.60  0/6      todos ok
+7      1.40  0.65  3/6      t3:226914 t13:2213860 dc:180137
+9      1.45  0.50  0/6      todos ok
+9      1.45  0.55  2/6      t3:12564072 dc:4890771
+9      1.45  0.60  5/6      t3:62669 t13:301969 t61:318216 t173:574852 dc:26950
+9      1.45  0.65  6/6      t3:8333 t13:722 t61:7970 t173:4648 dos:58619 dc:1620
+9      1.40  0.50  0/6      todos ok
+9      1.40  0.55  0/6      todos ok
+9      1.40  0.60  0/6      todos ok
+9      1.40  0.65  4/6      t3:898431 t13:146966 t61:1872558 dc:15487

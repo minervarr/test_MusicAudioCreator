@@ -1,0 +1,50 @@
+# E2 MEDIDO: seno de 1 kHz amplitud 0,5, entrada por punto, bits >= 2^20
+tasa     orden ceros         0-20k    20-50k   50-100k  SNR0-20k cruce_term max|s|
+DSD64    5     continua     -108.3     -65.2     -32.7     102.3       9.6k    1.2
+DSD64    5     opt20k       -126.1     -67.1     -33.4     120.1       3.4k    1.2
+DSD64    5     opt50k        -88.0     -85.4     -36.5      82.0       3.4k    1.2
+DSD64    5     opt100k       -61.8     -57.3     -53.7      55.8       3.4k    1.1
+DSD64    7     continua     -119.6     -60.5     -23.8     113.6      14.5k    1.4
+DSD64    7     opt20k       -147.8     -63.4     -24.7     141.8      20.7k    1.3
+DSD64    7     opt50k        -95.2     -91.4     -29.4      89.2       3.4k    1.2
+DSD64    7     opt100k       -55.4     -54.9     -51.3      49.4       3.4k    1.1
+DSD64    9     continua  INESTABLE en el bit 86330
+DSD64    9     opt20k       -142.9     -54.5     -21.6     136.9      22.1k    1.5
+DSD64    9     opt50k        -97.1     -92.8     -29.4      91.1       3.4k    1.2
+DSD64    9     opt100k       -44.9     -45.0     -47.4      38.9       3.4k    1.0
+DSD128   5     continua     -141.5     -98.3     -65.0     135.5      20.7k    1.3
+DSD128   5     opt20k       -158.7    -100.6     -65.8     152.7      24.8k    1.2
+DSD128   5     opt50k       -120.5    -117.9     -68.5     114.5       3.4k    1.2
+DSD128   5     opt100k       -93.4     -88.9     -85.5      87.4       3.4k    1.2
+DSD128   7     continua  INESTABLE en el bit 321313
+DSD128   7     opt20k       -192.3    -108.6     -61.2     186.3      32.4k    1.3
+DSD128   7     opt50k       -139.3    -135.8     -65.2     133.3      49.6k    1.2
+DSD128   7     opt100k       -98.4     -97.5     -91.6      92.4       3.4k    1.2
+DSD128   9     continua  INESTABLE en el bit 72040
+DSD128   9     opt20k    INESTABLE en el bit 137247
+DSD128   9     opt50k       -145.5    -143.6     -56.8     139.5      51.7k    1.3
+DSD128   9     opt100k       -99.2     -98.4     -93.5      93.2       3.4k    1.1
+DSD256   5     continua     -174.7    -131.3     -98.2     168.7      44.1k    1.3
+DSD256   5     opt20k       -191.3    -133.5     -98.7     185.3      44.8k    1.3
+DSD256   5     opt50k       -153.5    -151.1    -101.4     147.5      56.5k    1.2
+DSD256   5     opt100k      -126.3    -121.8    -118.0     120.3       3.4k    1.2
+DSD256   7     continua     -207.2    -151.0    -105.9     201.2      61.3k    1.5
+DSD256   7     opt20k    INESTABLE en el bit 1650765
+DSD256   7     opt50k    INESTABLE en el bit 1494784
+DSD256   7     opt100k      -142.9    -142.2    -136.2     136.9      99.9k    1.3
+DSD256   9     continua  INESTABLE en el bit 102997
+DSD256   9     opt20k    INESTABLE en el bit 330234
+DSD256   9     opt50k    INESTABLE en el bit 143675
+DSD256   9     opt100k      -148.6    -147.2    -144.2     142.6     104.0k    1.3
+DSD512   5     continua     -207.7    -164.5    -131.4     201.7      93.7k    1.3
+DSD512   5     opt20k       -223.3    -166.4    -131.9     217.3      93.0k    1.3
+DSD512   5     opt50k       -186.3    -184.2    -134.7     180.2     101.3k    1.2
+DSD512   5     opt100k      -159.2    -155.0    -151.4     153.2     118.5k    1.2
+DSD512   7     continua  INESTABLE en el bit 1245220
+DSD512   7     opt20k    INESTABLE en el bit 1558099
+DSD512   7     opt50k    INESTABLE en el bit 468715
+DSD512   7     opt100k      -187.5    -187.4    -181.2     181.5     146.1k    1.5
+DSD512   9     continua  INESTABLE en el bit 45050
+DSD512   9     opt20k    INESTABLE en el bit 338077
+DSD512   9     opt50k    INESTABLE en el bit 448421
+DSD512   9     opt100k   INESTABLE en el bit 206519

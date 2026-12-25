@@ -1,0 +1,180 @@
+NAVA 0
+# Lacrimosa (Requiem K. 626), compases 1-8: lo unico que escribio Mozart.
+# Fuente: assets/lacrimosa_andre.musicxml (edicion de Andre, medida por pixeles).
+# Falta que el autor la oiga y la coteje. La4 = 440 Hz, temperamento igual.
+# Cresc. del c.7 en voces y organo: +6 dB escalonados (valor provisional).
+# Generado por tools/transcripcion/lacrimosa_c1_8.py; no editar a mano.
+unidad 5/12      # una corchea de 12/8; la negra con puntillo = 48 por minuto
+
+# --- Violines I ---
+tono inicio=1 duracion=1 frecuencia=554.365262 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 C#5
+tono inicio=2 duracion=1 frecuencia=587.329536 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 D5
+tono inicio=4 duracion=1 frecuencia=880 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 A5
+tono inicio=5 duracion=1 frecuencia=932.327523 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 Bb5
+tono inicio=7 duracion=1 frecuencia=587.329536 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 D5
+tono inicio=8 duracion=1 frecuencia=554.365262 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 C#5
+tono inicio=10 duracion=1 frecuencia=1046.502261 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 C6
+tono inicio=11 duracion=1 frecuencia=932.327523 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 Bb5
+tono inicio=13 duracion=1 frecuencia=880 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 A5
+tono inicio=14 duracion=1 frecuencia=1174.659072 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 D6
+tono inicio=16 duracion=1 frecuencia=932.327523 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 Bb5
+tono inicio=17 duracion=1 frecuencia=783.990872 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 G5
+tono inicio=19 duracion=1 frecuencia=659.255114 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 E5
+tono inicio=20 duracion=1 frecuencia=698.456463 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 F5
+tono inicio=22 duracion=1 frecuencia=880 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 A5
+tono inicio=23 duracion=1 frecuencia=554.365262 volumen=-19.00 posicion=-0.6 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 C#5
+
+# --- Violines II ---
+tono inicio=0 duracion=2 frecuencia=349.228231 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 F4
+tono inicio=3 duracion=2 frecuencia=440 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 A4
+tono inicio=6 duracion=2 frecuencia=391.995436 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 G4
+tono inicio=9 duracion=2 frecuencia=554.365262 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 C#5
+tono inicio=12 duracion=2 frecuencia=587.329536 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 D5
+tono inicio=15 duracion=2 frecuencia=329.627557 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 E4
+tono inicio=18 duracion=2 frecuencia=293.664768 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 D4
+tono inicio=21 duracion=2 frecuencia=391.995436 volumen=-19.00 posicion=-0.3 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 G4
+
+# --- Viola ---
+tono inicio=0 duracion=2 frecuencia=293.664768 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 D4
+tono inicio=3 duracion=2 frecuencia=349.228231 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 F4
+tono inicio=6 duracion=2 frecuencia=329.627557 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 E4
+tono inicio=9 duracion=2 frecuencia=391.995436 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.1 G4
+tono inicio=12 duracion=2 frecuencia=349.228231 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 F4
+tono inicio=15 duracion=2 frecuencia=195.997718 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 G3
+tono inicio=18 duracion=2 frecuencia=220 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 A3
+tono inicio=21 duracion=2 frecuencia=220 volumen=-19.00 posicion=0.15 armonicos=1:1,2:1/2,3:1/3,4:1/4 envolvente=1/20,1/10,0.8,1/6   # c.2 A3
+
+# --- Canto (soprano) ---
+tono inicio=24 duracion=4 frecuencia=440 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A4
+tono inicio=28 duracion=1 frecuencia=698.456463 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 F5
+tono inicio=29 duracion=1 frecuencia=587.329536 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 D5
+tono inicio=30 duracion=3 frecuencia=587.329536 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 D5
+tono inicio=33 duracion=1 frecuencia=554.365262 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 C#5
+tono inicio=36 duracion=4 frecuencia=440 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 A4
+tono inicio=40 duracion=1 frecuencia=698.456463 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 F5
+tono inicio=41 duracion=1 frecuencia=587.329536 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 D5
+tono inicio=42 duracion=3 frecuencia=587.329536 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 D5
+tono inicio=45 duracion=1 frecuencia=554.365262 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 C#5
+tono inicio=48 duracion=1 frecuencia=293.664768 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 D4
+tono inicio=51 duracion=1 frecuencia=329.627557 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 E4
+tono inicio=54 duracion=1 frecuencia=349.228231 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 F4
+tono inicio=57 duracion=1 frecuencia=391.995436 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 G4
+tono inicio=60 duracion=1 frecuencia=440 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 A4
+tono inicio=63 duracion=1 frecuencia=493.883301 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 B4
+tono inicio=66 duracion=1 frecuencia=523.251131 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 C5
+tono inicio=69 duracion=1 frecuencia=587.329536 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 D5
+tono inicio=72 duracion=3 frecuencia=622.253967 volumen=-17.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 Eb5
+tono inicio=75 duracion=3 frecuencia=659.255114 volumen=-16.25 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 E5
+tono inicio=78 duracion=3 frecuencia=698.456463 volumen=-15.50 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 F5
+tono inicio=81 duracion=3 frecuencia=739.988845 volumen=-14.75 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 F#5
+tono inicio=84 duracion=3 frecuencia=783.990872 volumen=-14.00 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 G5
+tono inicio=87 duracion=3 frecuencia=830.609395 volumen=-13.25 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 G#5
+tono inicio=90 duracion=3 frecuencia=880 volumen=-12.50 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 A5
+tono inicio=93 duracion=1 frecuencia=440 volumen=-11.75 posicion=-0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 A4
+
+# --- Alto ---
+tono inicio=24 duracion=4 frecuencia=349.228231 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 F4
+tono inicio=28 duracion=1 frecuencia=293.664768 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 D4
+tono inicio=29 duracion=1 frecuencia=440 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A4
+tono inicio=30 duracion=3 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 G4
+tono inicio=33 duracion=1 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 G4
+tono inicio=36 duracion=4 frecuencia=349.228231 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 F4
+tono inicio=40 duracion=1 frecuencia=293.664768 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 D4
+tono inicio=41 duracion=1 frecuencia=440 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 A4
+tono inicio=42 duracion=3 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 G4
+tono inicio=45 duracion=1 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 G4
+tono inicio=48 duracion=1 frecuencia=220 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 A3
+tono inicio=51 duracion=1 frecuencia=277.182631 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 C#4
+tono inicio=54 duracion=1 frecuencia=293.664768 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 D4
+tono inicio=57 duracion=1 frecuencia=329.627557 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 E4
+tono inicio=60 duracion=1 frecuencia=349.228231 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 F4
+tono inicio=63 duracion=1 frecuencia=246.941651 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 B3
+tono inicio=66 duracion=1 frecuencia=329.627557 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 E4
+tono inicio=69 duracion=1 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 G4
+tono inicio=72 duracion=3 frecuencia=391.995436 volumen=-17.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 G4
+tono inicio=75 duracion=3 frecuencia=391.995436 volumen=-16.25 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 G4
+tono inicio=78 duracion=3 frecuencia=349.228231 volumen=-15.50 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 F4
+tono inicio=81 duracion=3 frecuencia=440 volumen=-14.75 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 A4
+tono inicio=84 duracion=3 frecuencia=391.995436 volumen=-14.00 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 G4
+tono inicio=87 duracion=3 frecuencia=523.251131 volumen=-13.25 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 C5
+tono inicio=90 duracion=3 frecuencia=523.251131 volumen=-12.50 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 C5
+tono inicio=93 duracion=1 frecuencia=554.365262 volumen=-11.75 posicion=-0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 C#5
+
+# --- Tenor ---
+tono inicio=24 duracion=4 frecuencia=293.664768 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 D4
+tono inicio=28 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A3
+tono inicio=29 duracion=1 frecuencia=174.614116 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 F3
+tono inicio=30 duracion=3 frecuencia=246.941651 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 B3
+tono inicio=33 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A3
+tono inicio=36 duracion=5 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 A3
+tono inicio=41 duracion=1 frecuencia=174.614116 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 F3
+tono inicio=42 duracion=3 frecuencia=246.941651 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 B3
+tono inicio=45 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 A3
+tono inicio=48 duracion=1 frecuencia=174.614116 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 F3
+tono inicio=51 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 A3
+tono inicio=54 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 A3
+tono inicio=57 duracion=1 frecuencia=261.625565 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 C4
+tono inicio=60 duracion=1 frecuencia=261.625565 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 C4
+tono inicio=63 duracion=1 frecuencia=207.652349 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 G#3
+tono inicio=66 duracion=1 frecuencia=220 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 A3
+tono inicio=69 duracion=1 frecuencia=246.941651 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 B3
+tono inicio=72 duracion=3 frecuencia=261.625565 volumen=-17.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 C4
+tono inicio=75 duracion=3 frecuencia=261.625565 volumen=-16.25 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 C4
+tono inicio=78 duracion=3 frecuencia=261.625565 volumen=-15.50 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 C4
+tono inicio=81 duracion=3 frecuencia=311.126984 volumen=-14.75 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 Eb4
+tono inicio=84 duracion=3 frecuencia=293.664768 volumen=-14.00 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 D4
+tono inicio=87 duracion=3 frecuencia=349.228231 volumen=-13.25 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 F4
+tono inicio=90 duracion=3 frecuencia=349.228231 volumen=-12.50 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 F4
+tono inicio=93 duracion=1 frecuencia=329.627557 volumen=-11.75 posicion=0.15 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 E4
+
+# --- Bajo ---
+tono inicio=24 duracion=5 frecuencia=146.832384 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 D3
+tono inicio=29 duracion=1 frecuencia=110 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A2
+tono inicio=30 duracion=3 frecuencia=164.813778 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 E3
+tono inicio=33 duracion=1 frecuencia=110 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.3 A2
+tono inicio=36 duracion=5 frecuencia=146.832384 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 D3
+tono inicio=41 duracion=1 frecuencia=146.832384 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 D3
+tono inicio=42 duracion=3 frecuencia=164.813778 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 E3
+tono inicio=45 duracion=1 frecuencia=110 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.4 A2
+tono inicio=48 duracion=1 frecuencia=146.832384 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 D3
+tono inicio=51 duracion=1 frecuencia=110 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 A2
+tono inicio=54 duracion=1 frecuencia=146.832384 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 D3
+tono inicio=57 duracion=1 frecuencia=130.812783 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.5 C3
+tono inicio=60 duracion=1 frecuencia=174.614116 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 F3
+tono inicio=63 duracion=1 frecuencia=164.813778 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 E3
+tono inicio=66 duracion=1 frecuencia=110 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 A2
+tono inicio=69 duracion=1 frecuencia=97.998859 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.6 G2
+tono inicio=72 duracion=3 frecuencia=130.812783 volumen=-17.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 C3
+tono inicio=75 duracion=3 frecuencia=233.081881 volumen=-16.25 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 Bb3
+tono inicio=78 duracion=3 frecuencia=220 volumen=-15.50 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 A3
+tono inicio=81 duracion=3 frecuencia=261.625565 volumen=-14.75 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.7 C4
+tono inicio=84 duracion=3 frecuencia=246.941651 volumen=-14.00 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 B3
+tono inicio=87 duracion=3 frecuencia=233.081881 volumen=-13.25 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 Bb3
+tono inicio=90 duracion=3 frecuencia=220 volumen=-12.50 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 A3
+tono inicio=93 duracion=1 frecuencia=220 volumen=-11.75 posicion=0.4 armonicos=1:1,2:1/3,3:1/6,4:1/12 envolvente=1/10,1/10,0.85,1/5   # c.8 A3
+
+# --- Organo y bajos (pauta propia) ---
+tono inicio=24 duracion=2 frecuencia=146.832384 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.3 D3
+tono inicio=27 duracion=2 frecuencia=174.614116 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.3 F3
+tono inicio=30 duracion=2 frecuencia=164.813778 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.3 E3
+tono inicio=33 duracion=2 frecuencia=110 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.3 A2
+tono inicio=36 duracion=2 frecuencia=146.832384 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.4 D3
+tono inicio=39 duracion=2 frecuencia=174.614116 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.4 F3
+tono inicio=42 duracion=2 frecuencia=164.813778 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.4 E3
+tono inicio=45 duracion=2 frecuencia=110 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.4 A2
+tono inicio=48 duracion=2 frecuencia=146.832384 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.5 D3
+tono inicio=51 duracion=2 frecuencia=110 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.5 A2
+tono inicio=54 duracion=2 frecuencia=146.832384 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.5 D3
+tono inicio=57 duracion=2 frecuencia=130.812783 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.5 C3
+tono inicio=60 duracion=2 frecuencia=174.614116 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.6 F3
+tono inicio=63 duracion=2 frecuencia=164.813778 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.6 E3
+tono inicio=66 duracion=2 frecuencia=110 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.6 A2
+tono inicio=69 duracion=2 frecuencia=97.998859 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.6 G2
+tono inicio=72 duracion=2 frecuencia=130.812783 volumen=-23.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.7 C3
+tono inicio=75 duracion=2 frecuencia=233.081881 volumen=-22.25 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.7 Bb3
+tono inicio=78 duracion=2 frecuencia=220 volumen=-21.50 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.7 A3
+tono inicio=81 duracion=2 frecuencia=261.625565 volumen=-20.75 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.7 C4
+tono inicio=84 duracion=2 frecuencia=246.941651 volumen=-20.00 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.8 B3
+tono inicio=87 duracion=2 frecuencia=233.081881 volumen=-19.25 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.8 Bb3
+tono inicio=90 duracion=2 frecuencia=220 volumen=-18.50 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.8 A3
+tono inicio=93 duracion=2 frecuencia=110 volumen=-17.75 posicion=0.55 armonicos=1:1,2:1/2,3:1/4,4:1/8 envolvente=1/50,0,1,1/10   # c.8 A2

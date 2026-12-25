@@ -1,0 +1,341 @@
+NAVA 1
+# Lacrimosa (Requiem K. 626), compases 1-8: REINTERPRETACION ELECTRONICA (version 2).
+# Las mismas notas de la edicion de Andre (assets/lacrimosa_andre.musicxml); otro diseno de sonido.
+# Sintesis: docs/10_diseno_sintesis.tex. La4 = 440 Hz, temperamento igual.
+# Cresc. del c.7 (voces y organo): +6 dB y +1.5 octavas de filtro, escalonados por nota (provisional).
+# Generado por tools/transcripcion/lacrimosa_electronica.py; no editar a mano.
+unidad 5/12      # una corchea de 12/8
+
+# --- Violines I: sierras anchas, filtro que respira ---
+tono inicio=1 duracion=1 frecuencia=554.365262 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 C#5
+tono inicio=2 duracion=1 frecuencia=587.329536 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 D5
+tono inicio=4 duracion=1 frecuencia=880 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 A5
+tono inicio=5 duracion=1 frecuencia=932.327523 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 Bb5
+tono inicio=7 duracion=1 frecuencia=587.329536 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 D5
+tono inicio=8 duracion=1 frecuencia=554.365262 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 C#5
+tono inicio=10 duracion=1 frecuencia=1046.502261 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 C6
+tono inicio=11 duracion=1 frecuencia=932.327523 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 Bb5
+tono inicio=13 duracion=1 frecuencia=880 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 A5
+tono inicio=14 duracion=1 frecuencia=1174.659072 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 D6
+tono inicio=16 duracion=1 frecuencia=932.327523 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 Bb5
+tono inicio=17 duracion=1 frecuencia=783.990872 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 G5
+tono inicio=19 duracion=1 frecuencia=659.255114 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 E5
+tono inicio=20 duracion=1 frecuencia=698.456463 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 F5
+tono inicio=22 duracion=1 frecuencia=880 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 A5
+tono inicio=23 duracion=1 frecuencia=554.365262 volumen=-23.00 posicion=-0.6
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1100 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 C#5
+
+# --- Violines II ---
+tono inicio=0 duracion=2 frecuencia=349.228231 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 F4
+tono inicio=3 duracion=2 frecuencia=440 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 A4
+tono inicio=6 duracion=2 frecuencia=391.995436 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 G4
+tono inicio=9 duracion=2 frecuencia=554.365262 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.1 C#5
+tono inicio=12 duracion=2 frecuencia=587.329536 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 D5
+tono inicio=15 duracion=2 frecuencia=329.627557 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 E4
+tono inicio=18 duracion=2 frecuencia=293.664768 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 D4
+tono inicio=21 duracion=2 frecuencia=391.995436 volumen=-23.00 posicion=-0.3
+     onda=sierra unison=5 desafinacion=11 filtro=pasabajos corte=1000 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:5:9 envolvente=1/12,1/8,0.85,1/3   # c.2 G4
+
+# --- Viola ---
+tono inicio=0 duracion=2 frecuencia=293.664768 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.1 D4
+tono inicio=3 duracion=2 frecuencia=349.228231 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.1 F4
+tono inicio=6 duracion=2 frecuencia=329.627557 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.1 E4
+tono inicio=9 duracion=2 frecuencia=391.995436 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.1 G4
+tono inicio=12 duracion=2 frecuencia=349.228231 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.2 F4
+tono inicio=15 duracion=2 frecuencia=195.997718 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.2 G3
+tono inicio=18 duracion=2 frecuencia=220 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.2 A3
+tono inicio=21 duracion=2 frecuencia=220 volumen=-23.00 posicion=0.15
+     onda=sierra unison=4 desafinacion=9 filtro=pasabajos corte=800 resonancia=1.6 curva=corte:1/6,2/5,0.5,1/3:1.5 lfo=tono:4.6:9 envolvente=1/12,1/8,0.85,1/3   # c.2 A3
+
+# --- Canto: pulso que se mueve ---
+tono inicio=24 duracion=4 frecuencia=440 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.3 A4
+tono inicio=28 duracion=1 frecuencia=698.456463 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.3 F5
+tono inicio=29 duracion=1 frecuencia=587.329536 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.3 D5
+tono inicio=30 duracion=3 frecuencia=587.329536 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.3 D5
+tono inicio=33 duracion=1 frecuencia=554.365262 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.3 C#5
+tono inicio=36 duracion=4 frecuencia=440 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.4 A4
+tono inicio=40 duracion=1 frecuencia=698.456463 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.4 F5
+tono inicio=41 duracion=1 frecuencia=587.329536 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.4 D5
+tono inicio=42 duracion=3 frecuencia=587.329536 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.4 D5
+tono inicio=45 duracion=1 frecuencia=554.365262 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.4 C#5
+tono inicio=48 duracion=1 frecuencia=293.664768 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.5 D4
+tono inicio=51 duracion=1 frecuencia=329.627557 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.5 E4
+tono inicio=54 duracion=1 frecuencia=349.228231 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.5 F4
+tono inicio=57 duracion=1 frecuencia=391.995436 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.5 G4
+tono inicio=60 duracion=1 frecuencia=440 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.6 A4
+tono inicio=63 duracion=1 frecuencia=493.883301 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.6 B4
+tono inicio=66 duracion=1 frecuencia=523.251131 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.6 C5
+tono inicio=69 duracion=1 frecuencia=587.329536 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.6 D5
+tono inicio=72 duracion=3 frecuencia=622.253967 volumen=-22.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1500 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.7 Eb5
+tono inicio=75 duracion=3 frecuencia=659.255114 volumen=-21.25 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1708 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.7 E5
+tono inicio=78 duracion=3 frecuencia=698.456463 volumen=-20.50 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=1945 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.7 F5
+tono inicio=81 duracion=3 frecuencia=739.988845 volumen=-19.75 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=2215 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.7 F#5
+tono inicio=84 duracion=3 frecuencia=783.990872 volumen=-19.00 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=2523 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.8 G5
+tono inicio=87 duracion=3 frecuencia=830.609395 volumen=-18.25 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=2873 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.8 G#5
+tono inicio=90 duracion=3 frecuencia=880 volumen=-17.50 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=3272 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.8 A5
+tono inicio=93 duracion=1 frecuencia=440 volumen=-16.75 posicion=-0.4
+     onda=cuadrada ancho=0.42 unison=3 desafinacion=7 filtro=pasabajos corte=3726 resonancia=1.2 lfo=ancho:0.35:0.14 lfo=tono:4.2:10 envolvente=1/8,1/8,0.85,1/3   # c.8 A4
+
+# --- Alto ---
+tono inicio=24 duracion=4 frecuencia=349.228231 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.3 F4
+tono inicio=28 duracion=1 frecuencia=293.664768 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.3 D4
+tono inicio=29 duracion=1 frecuencia=440 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.3 A4
+tono inicio=30 duracion=3 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.3 G4
+tono inicio=33 duracion=1 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.3 G4
+tono inicio=36 duracion=4 frecuencia=349.228231 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.4 F4
+tono inicio=40 duracion=1 frecuencia=293.664768 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.4 D4
+tono inicio=41 duracion=1 frecuencia=440 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.4 A4
+tono inicio=42 duracion=3 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.4 G4
+tono inicio=45 duracion=1 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.4 G4
+tono inicio=48 duracion=1 frecuencia=220 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.5 A3
+tono inicio=51 duracion=1 frecuencia=277.182631 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.5 C#4
+tono inicio=54 duracion=1 frecuencia=293.664768 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.5 D4
+tono inicio=57 duracion=1 frecuencia=329.627557 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.5 E4
+tono inicio=60 duracion=1 frecuencia=349.228231 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.6 F4
+tono inicio=63 duracion=1 frecuencia=246.941651 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.6 B3
+tono inicio=66 duracion=1 frecuencia=329.627557 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.6 E4
+tono inicio=69 duracion=1 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.6 G4
+tono inicio=72 duracion=3 frecuencia=391.995436 volumen=-22.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1300 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.7 G4
+tono inicio=75 duracion=3 frecuencia=391.995436 volumen=-21.25 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1480 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.7 G4
+tono inicio=78 duracion=3 frecuencia=349.228231 volumen=-20.50 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1686 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.7 F4
+tono inicio=81 duracion=3 frecuencia=440 volumen=-19.75 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=1920 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.7 A4
+tono inicio=84 duracion=3 frecuencia=391.995436 volumen=-19.00 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=2186 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.8 G4
+tono inicio=87 duracion=3 frecuencia=523.251131 volumen=-18.25 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=2490 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.8 C5
+tono inicio=90 duracion=3 frecuencia=523.251131 volumen=-17.50 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=2835 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.8 C5
+tono inicio=93 duracion=1 frecuencia=554.365262 volumen=-16.75 posicion=-0.15
+     onda=cuadrada ancho=0.4 unison=3 desafinacion=7 filtro=pasabajos corte=3229 resonancia=1.2 lfo=ancho:0.3:0.14 lfo=tono:4.4:10 envolvente=1/8,1/8,0.85,1/3   # c.8 C#5
+
+# --- Tenor ---
+tono inicio=24 duracion=4 frecuencia=293.664768 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.3 D4
+tono inicio=28 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.3 A3
+tono inicio=29 duracion=1 frecuencia=174.614116 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.3 F3
+tono inicio=30 duracion=3 frecuencia=246.941651 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.3 B3
+tono inicio=33 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.3 A3
+tono inicio=36 duracion=5 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.4 A3
+tono inicio=41 duracion=1 frecuencia=174.614116 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.4 F3
+tono inicio=42 duracion=3 frecuencia=246.941651 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.4 B3
+tono inicio=45 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.4 A3
+tono inicio=48 duracion=1 frecuencia=174.614116 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.5 F3
+tono inicio=51 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.5 A3
+tono inicio=54 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.5 A3
+tono inicio=57 duracion=1 frecuencia=261.625565 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.5 C4
+tono inicio=60 duracion=1 frecuencia=261.625565 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.6 C4
+tono inicio=63 duracion=1 frecuencia=207.652349 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.6 G#3
+tono inicio=66 duracion=1 frecuencia=220 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.6 A3
+tono inicio=69 duracion=1 frecuencia=246.941651 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.6 B3
+tono inicio=72 duracion=3 frecuencia=261.625565 volumen=-22.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1100 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.7 C4
+tono inicio=75 duracion=3 frecuencia=261.625565 volumen=-21.25 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1253 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.7 C4
+tono inicio=78 duracion=3 frecuencia=261.625565 volumen=-20.50 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1427 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.7 C4
+tono inicio=81 duracion=3 frecuencia=311.126984 volumen=-19.75 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1625 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.7 Eb4
+tono inicio=84 duracion=3 frecuencia=293.664768 volumen=-19.00 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=1850 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.8 D4
+tono inicio=87 duracion=3 frecuencia=349.228231 volumen=-18.25 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=2107 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.8 F4
+tono inicio=90 duracion=3 frecuencia=349.228231 volumen=-17.50 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=2399 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.8 F4
+tono inicio=93 duracion=1 frecuencia=329.627557 volumen=-16.75 posicion=0.15
+     onda=cuadrada ancho=0.38 unison=3 desafinacion=7 filtro=pasabajos corte=2732 resonancia=1.2 lfo=ancho:0.27:0.14 lfo=tono:4.0:10 envolvente=1/8,1/8,0.85,1/3   # c.8 E4
+
+# --- Bajo: sierra con sub y distorsion suave ---
+tono inicio=24 duracion=5 frecuencia=146.832384 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.3 D3
+tono inicio=29 duracion=1 frecuencia=110 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.3 A2
+tono inicio=30 duracion=3 frecuencia=164.813778 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.3 E3
+tono inicio=33 duracion=1 frecuencia=110 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.3 A2
+tono inicio=36 duracion=5 frecuencia=146.832384 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.4 D3
+tono inicio=41 duracion=1 frecuencia=146.832384 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.4 D3
+tono inicio=42 duracion=3 frecuencia=164.813778 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.4 E3
+tono inicio=45 duracion=1 frecuencia=110 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.4 A2
+tono inicio=48 duracion=1 frecuencia=146.832384 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.5 D3
+tono inicio=51 duracion=1 frecuencia=110 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.5 A2
+tono inicio=54 duracion=1 frecuencia=146.832384 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.5 D3
+tono inicio=57 duracion=1 frecuencia=130.812783 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.5 C3
+tono inicio=60 duracion=1 frecuencia=174.614116 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.6 F3
+tono inicio=63 duracion=1 frecuencia=164.813778 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.6 E3
+tono inicio=66 duracion=1 frecuencia=110 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.6 A2
+tono inicio=69 duracion=1 frecuencia=97.998859 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.6 G2
+tono inicio=72 duracion=3 frecuencia=130.812783 volumen=-22.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=700 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.7 C3
+tono inicio=75 duracion=3 frecuencia=233.081881 volumen=-21.25 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=797 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.7 Bb3
+tono inicio=78 duracion=3 frecuencia=220 volumen=-20.50 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=908 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.7 A3
+tono inicio=81 duracion=3 frecuencia=261.625565 volumen=-19.75 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=1034 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.7 C4
+tono inicio=84 duracion=3 frecuencia=246.941651 volumen=-19.00 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=1177 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.8 B3
+tono inicio=87 duracion=3 frecuencia=233.081881 volumen=-18.25 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=1341 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.8 Bb3
+tono inicio=90 duracion=3 frecuencia=220 volumen=-17.50 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=1527 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.8 A3
+tono inicio=93 duracion=1 frecuencia=220 volumen=-16.75 posicion=0.4
+     onda=sierra unison=2 desafinacion=5 sub=0.8 filtro=pasabajos corte=1739 resonancia=2.5 curva=corte:1/20,1/3,0.4,1/4:1.2 distorsion=9:suave envolvente=1/20,1/6,0.9,1/3   # c.8 A3
+
+# --- Organo y bajos: sub-grave sucio ---
+tono inicio=24 duracion=2 frecuencia=146.832384 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.3 D3
+tono inicio=27 duracion=2 frecuencia=174.614116 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.3 F3
+tono inicio=30 duracion=2 frecuencia=164.813778 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.3 E3
+tono inicio=33 duracion=2 frecuencia=110 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.3 A2
+tono inicio=36 duracion=2 frecuencia=146.832384 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.4 D3
+tono inicio=39 duracion=2 frecuencia=174.614116 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.4 F3
+tono inicio=42 duracion=2 frecuencia=164.813778 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.4 E3
+tono inicio=45 duracion=2 frecuencia=110 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.4 A2
+tono inicio=48 duracion=2 frecuencia=146.832384 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.5 D3
+tono inicio=51 duracion=2 frecuencia=110 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.5 A2
+tono inicio=54 duracion=2 frecuencia=146.832384 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.5 D3
+tono inicio=57 duracion=2 frecuencia=130.812783 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.5 C3
+tono inicio=60 duracion=2 frecuencia=174.614116 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.6 F3
+tono inicio=63 duracion=2 frecuencia=164.813778 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.6 E3
+tono inicio=66 duracion=2 frecuencia=110 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.6 A2
+tono inicio=69 duracion=2 frecuencia=97.998859 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.6 G2
+tono inicio=72 duracion=2 frecuencia=130.812783 volumen=-24.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=320 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.7 C3
+tono inicio=75 duracion=2 frecuencia=233.081881 volumen=-23.25 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=364 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.7 Bb3
+tono inicio=78 duracion=2 frecuencia=220 volumen=-22.50 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=415 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.7 A3
+tono inicio=81 duracion=2 frecuencia=261.625565 volumen=-21.75 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=473 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.7 C4
+tono inicio=84 duracion=2 frecuencia=246.941651 volumen=-21.00 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=538 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.8 B3
+tono inicio=87 duracion=2 frecuencia=233.081881 volumen=-20.25 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=613 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.8 Bb3
+tono inicio=90 duracion=2 frecuencia=220 volumen=-19.50 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=698 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.8 A3
+tono inicio=93 duracion=2 frecuencia=110 volumen=-18.75 posicion=0.55
+     onda=sierra sub=1.2 filtro=pasabajos corte=795 resonancia=3.5 curva=corte:1/50,1/4,0.35,1/6:1.4 distorsion=16:suave envolvente=1/50,0,1,1/5   # c.8 A2
+
+# --- Soplo de ruido que sube hacia el compas 8 ---
+tono inicio=72 duracion=24 frecuencia=440 volumen=-34 posicion=0
+     onda=ruido filtro=pasabanda corte=500 resonancia=2.5 curva=corte:10,0,1,1:3 envolvente=10,0,1,1

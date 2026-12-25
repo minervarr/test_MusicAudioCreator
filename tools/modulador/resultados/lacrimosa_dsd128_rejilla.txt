@@ -1,0 +1,6 @@
+# f128_1.dsd128.dsf: 5644800 Hz; ventanas de 524288 bits, nseg 16384; ganancia declarada -4.00 dB; dB re seno de amplitud 1
+desde_s  senal_0-20k  err_0-20k err_20-50k err_50-100k  SNR_0-20k
+0.31          -22.9     -181.3      -99.5      -52.2      158.4
+9.2           -23.8     -175.1      -99.2      -51.9      151.3
+24.0          -16.3     -180.9      -98.9      -51.7      164.5
+37.5          -15.3     -168.2      -99.1      -51.4      152.9

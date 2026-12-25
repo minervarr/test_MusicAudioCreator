@@ -1,0 +1,13 @@
+# E4 MEDIDO: DSD64, orden 7, ceros optimizados 20k, seno 1 kHz, 2^20 bits, entrada por punto
+lazo simple (E2)   techo estable 0.50 | a 0,50: ruido 0-20k -147.8 dB, SNR 141.8 dB | tiempo x1.0
+    amp:SNR 0.50:142 0.55:INEST@27166 0.60:INEST@731 0.65:INEST@651 0.70:INEST@464 0.75:INEST@527 0.80:INEST@465 0.85:INEST@412
+M=1 D=32           techo estable 0.50 | a 0,50: ruido 0-20k -147.8 dB, SNR 141.8 dB | tiempo x2.5
+    amp:SNR 0.50:142 0.55:INEST@27166 0.60:INEST@731 0.65:INEST@651 0.70:INEST@464 0.75:INEST@527 0.80:INEST@465 0.85:INEST@412
+M=8 D=32           techo estable 0.55 | a 0,50: ruido 0-20k -145.1 dB, SNR 139.1 dB | tiempo x35.6
+    amp:SNR 0.50:139 0.55:140 0.60:INEST@466973 0.65:INEST@139398 0.70:INEST@10760 0.75:INEST@635 0.80:INEST@503 0.85:INEST@451
+M=8 D=128          techo estable 0.60 | a 0,50: ruido 0-20k -145.6 dB, SNR 139.5 dB | tiempo x43.7
+    amp:SNR 0.50:140 0.55:140 0.60:141 0.65:INEST@246446 0.70:INEST@18200 0.75:INEST@1990 0.80:INEST@515 0.85:INEST@560
+M=32 D=32          techo estable 0.65 | a 0,50: ruido 0-20k -145.3 dB, SNR 139.3 dB | tiempo x134.4
+    amp:SNR 0.50:139 0.55:140 0.60:140 0.65:141 0.70:INEST@157042 0.75:INEST@9583 0.80:INEST@3199 0.85:INEST@589
+M=32 D=128         techo estable 0.70 | a 0,50: ruido 0-20k -145.8 dB, SNR 139.8 dB | tiempo x161.2
+    amp:SNR 0.50:140 0.55:140 0.60:141 0.65:142 0.70:141 0.75:INEST@2116 0.80:INEST@664 0.85:INEST@639

@@ -1,0 +1,26 @@
+# E3 MEDIDO en DSD64: seno ~1,1 kHz (0,2) + interferente (0,2) en fs-10 kHz (clase A)
+# alias_u = nivel en la banda de audio de lo replegado (dB re el interferente), medido sobre u_n
+# alias_bits = igual, medido sobre los bits del modulador (orden 7); suelo_bits = ruido local
+k        tono_dB      alias_u esperado(sinc^k)     alias_bits     suelo_bits
+0       0.000000         0.00           0.00          -0.00         -143.4
+1      -0.000002       -49.06         -49.06         -49.06         -143.0
+2      -0.000004       -98.13         -98.13         -98.13         -143.2
+3      -0.000007      -147.19        -147.19        -143.38         -143.0
+# tono_dB = nivel del tono de 1 kHz respecto de su valor ideal: la caida sinc^k vale
+#   -20 k log10(sinc(1 kHz/fs)) = 0.000002 dB por cada k (compensable: se conoce la frecuencia)
+
+# validacion NO circular de la cuadratura B-spline (k=1,2,3) contra A sinc^k sin(...) sobre un seno:
+#   13 ciclos/segmento, k=1: error maximo 4.44e-16
+#   13 ciclos/segmento, k=2: error maximo 4.72e-16
+#   13 ciclos/segmento, k=3: error maximo 5.55e-16
+#   32653 ciclos/segmento, k=1: error maximo 1.21e-16
+#   32653 ciclos/segmento, k=2: error maximo 8.49e-17
+#   32653 ciclos/segmento, k=3: error maximo 1.20e-16
+# cuadratura (k=1) frente a forma cerrada: error maximo 3.66e-14 en 4000 bits (8 con salto dentro), tolerancia 1e-13
+# E3 MEDIDO en DSD64, clase B: tanh(4 sierra), sierra de 5254.1 Hz; potencia en 0-20 kHz FUERA de los armonicos
+# (replegado de los armonicos sobre fs/2), dB re un seno unidad, 262144 bits
+k=0  fuera_armonicos = -49.0 dB
+k=1  fuera_armonicos = -102.2 dB
+k=2  fuera_armonicos = -147.3 dB
+k=3  fuera_armonicos = -190.6 dB
+# cuadratura que llego a la profundidad maxima sin cumplir la tolerancia (en este proceso): 0 veces

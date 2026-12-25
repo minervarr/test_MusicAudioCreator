@@ -1,0 +1,4 @@
+NAVA 1
+# Oraculo de la viola digital (docs/26): valores de referencia en tests/data/oraculo_viola.txt (instrumentos/viola/oraculo.py)
+viola inicio=0 duracion=1/2 frecuencia=440 presion=0.4>0.9 arco=0.5>1 vibrato=20 vibrato_frecuencia=5.5 vibrato_retraso=1/5 ligado=1/10 desde=392 ataque=1/20 liberacion=1/10 tipo=violin posicion=-0.5 volumen=-6
+viola inicio=1/5 duracion=3/10 frecuencia=110 presion=1 tipo=violonchelo vibrato=10 vibrato_retraso=0

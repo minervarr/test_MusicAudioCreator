@@ -1,0 +1,8 @@
+NAVA 1
+# Oraculo del piano digital (docs/26): valores de referencia en tests/data/oraculo_piano.txt (instrumentos/piano/oraculo.py)
+piano inicio=0 duracion=1/5 frecuencia=220 fuerza=0.8 volumen=-6 posicion=-0.4
+piano inicio=1/10 duracion=1/10 frecuencia=1661/5 fuerza=0.5 caida=3 apagado=0.1 posicion=0.6
+piano inicio=3/10 duracion=1/20 frecuencia=55 fuerza=1 apagado=0.2
+pedal inicio=3/20 fin=1/2 subida=1/20 bajada=1/10 profundidad=0.9 desde=100 hasta=1000
+pedal tipo=tonal inicio=1/20 fin=7/20 subida=1/40
+pedal tipo=suave inicio=0 fin=1/5 profundidad=0.5

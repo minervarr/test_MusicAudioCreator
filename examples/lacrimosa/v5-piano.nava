@@ -1,0 +1,212 @@
+NAVA 1
+# Lacrimosa (Requiem K. 626), compases 1-8, con los PIANO digital de docs/26 (no simulados).
+# Las mismas notas que v1-fiel (edicion de Andre, assets/lacrimosa_andre.musicxml). La4 = 440 Hz, temperamento igual.
+# Generado por tools/transcripcion/lacrimosa_instrumentos.py; no editar a mano.
+unidad 5/12      # una corchea de 12/8
+
+# pedal derecho en cada tiempo (negra con puntillo = 3 corcheas), levantado una decima de corchea entre tiempos
+pedal inicio=0.1 fin=3 subida=1/20 bajada=1/20
+pedal inicio=3.1 fin=6 subida=1/20 bajada=1/20
+pedal inicio=6.1 fin=9 subida=1/20 bajada=1/20
+pedal inicio=9.1 fin=12 subida=1/20 bajada=1/20
+pedal inicio=12.1 fin=15 subida=1/20 bajada=1/20
+pedal inicio=15.1 fin=18 subida=1/20 bajada=1/20
+pedal inicio=18.1 fin=21 subida=1/20 bajada=1/20
+pedal inicio=21.1 fin=24 subida=1/20 bajada=1/20
+pedal inicio=24.1 fin=27 subida=1/20 bajada=1/20
+pedal inicio=27.1 fin=30 subida=1/20 bajada=1/20
+pedal inicio=30.1 fin=33 subida=1/20 bajada=1/20
+pedal inicio=33.1 fin=36 subida=1/20 bajada=1/20
+pedal inicio=36.1 fin=39 subida=1/20 bajada=1/20
+pedal inicio=39.1 fin=42 subida=1/20 bajada=1/20
+pedal inicio=42.1 fin=45 subida=1/20 bajada=1/20
+pedal inicio=45.1 fin=48 subida=1/20 bajada=1/20
+pedal inicio=48.1 fin=51 subida=1/20 bajada=1/20
+pedal inicio=51.1 fin=54 subida=1/20 bajada=1/20
+pedal inicio=54.1 fin=57 subida=1/20 bajada=1/20
+pedal inicio=57.1 fin=60 subida=1/20 bajada=1/20
+pedal inicio=60.1 fin=63 subida=1/20 bajada=1/20
+pedal inicio=63.1 fin=66 subida=1/20 bajada=1/20
+pedal inicio=66.1 fin=69 subida=1/20 bajada=1/20
+pedal inicio=69.1 fin=72 subida=1/20 bajada=1/20
+pedal inicio=72.1 fin=75 subida=1/20 bajada=1/20
+pedal inicio=75.1 fin=78 subida=1/20 bajada=1/20
+pedal inicio=78.1 fin=81 subida=1/20 bajada=1/20
+pedal inicio=81.1 fin=84 subida=1/20 bajada=1/20
+pedal inicio=84.1 fin=87 subida=1/20 bajada=1/20
+pedal inicio=87.1 fin=90 subida=1/20 bajada=1/20
+pedal inicio=90.1 fin=93 subida=1/20 bajada=1/20
+pedal inicio=93.1 fin=96 subida=1/20 bajada=1/20
+
+# --- Violines I ---
+piano inicio=1 duracion=1 frecuencia=554.365262 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 C#5
+piano inicio=2 duracion=1 frecuencia=587.329536 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 D5
+piano inicio=4 duracion=1 frecuencia=880 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 A5
+piano inicio=5 duracion=1 frecuencia=932.327523 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 Bb5
+piano inicio=7 duracion=1 frecuencia=587.329536 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 D5
+piano inicio=8 duracion=1 frecuencia=554.365262 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 C#5
+piano inicio=10 duracion=1 frecuencia=1046.502261 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 C6
+piano inicio=11 duracion=1 frecuencia=932.327523 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.1 Bb5
+piano inicio=13 duracion=1 frecuencia=880 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 A5
+piano inicio=14 duracion=1 frecuencia=1174.659072 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 D6
+piano inicio=16 duracion=1 frecuencia=932.327523 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 Bb5
+piano inicio=17 duracion=1 frecuencia=783.990872 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 G5
+piano inicio=19 duracion=1 frecuencia=659.255114 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 E5
+piano inicio=20 duracion=1 frecuencia=698.456463 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 F5
+piano inicio=22 duracion=1 frecuencia=880 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 A5
+piano inicio=23 duracion=1 frecuencia=554.365262 fuerza=0.75 volumen=-18.00 posicion=-0.6   # c.2 C#5
+
+# --- Violines II ---
+piano inicio=0 duracion=2 frecuencia=349.228231 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.1 F4
+piano inicio=3 duracion=2 frecuencia=440 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.1 A4
+piano inicio=6 duracion=2 frecuencia=391.995436 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.1 G4
+piano inicio=9 duracion=2 frecuencia=554.365262 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.1 C#5
+piano inicio=12 duracion=2 frecuencia=587.329536 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.2 D5
+piano inicio=15 duracion=2 frecuencia=329.627557 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.2 E4
+piano inicio=18 duracion=2 frecuencia=293.664768 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.2 D4
+piano inicio=21 duracion=2 frecuencia=391.995436 fuerza=0.6 volumen=-18.00 posicion=-0.3   # c.2 G4
+
+# --- Viola ---
+piano inicio=0 duracion=2 frecuencia=293.664768 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.1 D4
+piano inicio=3 duracion=2 frecuencia=349.228231 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.1 F4
+piano inicio=6 duracion=2 frecuencia=329.627557 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.1 E4
+piano inicio=9 duracion=2 frecuencia=391.995436 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.1 G4
+piano inicio=12 duracion=2 frecuencia=349.228231 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.2 F4
+piano inicio=15 duracion=2 frecuencia=195.997718 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.2 G3
+piano inicio=18 duracion=2 frecuencia=220 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.2 A3
+piano inicio=21 duracion=2 frecuencia=220 fuerza=0.6 volumen=-18.00 posicion=0.15   # c.2 A3
+
+# --- Canto (soprano) ---
+piano inicio=24 duracion=4 frecuencia=440 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.3 A4
+piano inicio=28 duracion=1 frecuencia=698.456463 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.3 F5
+piano inicio=29 duracion=1 frecuencia=587.329536 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.3 D5
+piano inicio=30 duracion=3 frecuencia=587.329536 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.3 D5
+piano inicio=33 duracion=1 frecuencia=554.365262 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.3 C#5
+piano inicio=36 duracion=4 frecuencia=440 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.4 A4
+piano inicio=40 duracion=1 frecuencia=698.456463 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.4 F5
+piano inicio=41 duracion=1 frecuencia=587.329536 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.4 D5
+piano inicio=42 duracion=3 frecuencia=587.329536 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.4 D5
+piano inicio=45 duracion=1 frecuencia=554.365262 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.4 C#5
+piano inicio=48 duracion=1 frecuencia=293.664768 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.5 D4
+piano inicio=51 duracion=1 frecuencia=329.627557 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.5 E4
+piano inicio=54 duracion=1 frecuencia=349.228231 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.5 F4
+piano inicio=57 duracion=1 frecuencia=391.995436 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.5 G4
+piano inicio=60 duracion=1 frecuencia=440 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.6 A4
+piano inicio=63 duracion=1 frecuencia=493.883301 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.6 B4
+piano inicio=66 duracion=1 frecuencia=523.251131 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.6 C5
+piano inicio=69 duracion=1 frecuencia=587.329536 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.6 D5
+piano inicio=72 duracion=3 frecuencia=622.253967 fuerza=0.75 volumen=-16.00 posicion=-0.4   # c.7 Eb5
+piano inicio=75 duracion=3 frecuencia=659.255114 fuerza=0.75 volumen=-15.25 posicion=-0.4   # c.7 E5
+piano inicio=78 duracion=3 frecuencia=698.456463 fuerza=0.75 volumen=-14.50 posicion=-0.4   # c.7 F5
+piano inicio=81 duracion=3 frecuencia=739.988845 fuerza=0.75 volumen=-13.75 posicion=-0.4   # c.7 F#5
+piano inicio=84 duracion=3 frecuencia=783.990872 fuerza=0.75 volumen=-13.00 posicion=-0.4   # c.8 G5
+piano inicio=87 duracion=3 frecuencia=830.609395 fuerza=0.75 volumen=-12.25 posicion=-0.4   # c.8 G#5
+piano inicio=90 duracion=3 frecuencia=880 fuerza=0.75 volumen=-11.50 posicion=-0.4   # c.8 A5
+piano inicio=93 duracion=1 frecuencia=440 fuerza=0.75 volumen=-10.75 posicion=-0.4   # c.8 A4
+
+# --- Alto ---
+piano inicio=24 duracion=4 frecuencia=349.228231 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.3 F4
+piano inicio=28 duracion=1 frecuencia=293.664768 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.3 D4
+piano inicio=29 duracion=1 frecuencia=440 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.3 A4
+piano inicio=30 duracion=3 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.3 G4
+piano inicio=33 duracion=1 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.3 G4
+piano inicio=36 duracion=4 frecuencia=349.228231 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.4 F4
+piano inicio=40 duracion=1 frecuencia=293.664768 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.4 D4
+piano inicio=41 duracion=1 frecuencia=440 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.4 A4
+piano inicio=42 duracion=3 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.4 G4
+piano inicio=45 duracion=1 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.4 G4
+piano inicio=48 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.5 A3
+piano inicio=51 duracion=1 frecuencia=277.182631 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.5 C#4
+piano inicio=54 duracion=1 frecuencia=293.664768 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.5 D4
+piano inicio=57 duracion=1 frecuencia=329.627557 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.5 E4
+piano inicio=60 duracion=1 frecuencia=349.228231 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.6 F4
+piano inicio=63 duracion=1 frecuencia=246.941651 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.6 B3
+piano inicio=66 duracion=1 frecuencia=329.627557 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.6 E4
+piano inicio=69 duracion=1 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.6 G4
+piano inicio=72 duracion=3 frecuencia=391.995436 fuerza=0.6 volumen=-16.00 posicion=-0.15   # c.7 G4
+piano inicio=75 duracion=3 frecuencia=391.995436 fuerza=0.6 volumen=-15.25 posicion=-0.15   # c.7 G4
+piano inicio=78 duracion=3 frecuencia=349.228231 fuerza=0.6 volumen=-14.50 posicion=-0.15   # c.7 F4
+piano inicio=81 duracion=3 frecuencia=440 fuerza=0.6 volumen=-13.75 posicion=-0.15   # c.7 A4
+piano inicio=84 duracion=3 frecuencia=391.995436 fuerza=0.6 volumen=-13.00 posicion=-0.15   # c.8 G4
+piano inicio=87 duracion=3 frecuencia=523.251131 fuerza=0.6 volumen=-12.25 posicion=-0.15   # c.8 C5
+piano inicio=90 duracion=3 frecuencia=523.251131 fuerza=0.6 volumen=-11.50 posicion=-0.15   # c.8 C5
+piano inicio=93 duracion=1 frecuencia=554.365262 fuerza=0.6 volumen=-10.75 posicion=-0.15   # c.8 C#5
+
+# --- Tenor ---
+piano inicio=24 duracion=4 frecuencia=293.664768 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.3 D4
+piano inicio=28 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.3 A3
+piano inicio=29 duracion=1 frecuencia=174.614116 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.3 F3
+piano inicio=30 duracion=3 frecuencia=246.941651 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.3 B3
+piano inicio=33 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.3 A3
+piano inicio=36 duracion=5 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.4 A3
+piano inicio=41 duracion=1 frecuencia=174.614116 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.4 F3
+piano inicio=42 duracion=3 frecuencia=246.941651 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.4 B3
+piano inicio=45 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.4 A3
+piano inicio=48 duracion=1 frecuencia=174.614116 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.5 F3
+piano inicio=51 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.5 A3
+piano inicio=54 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.5 A3
+piano inicio=57 duracion=1 frecuencia=261.625565 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.5 C4
+piano inicio=60 duracion=1 frecuencia=261.625565 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.6 C4
+piano inicio=63 duracion=1 frecuencia=207.652349 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.6 G#3
+piano inicio=66 duracion=1 frecuencia=220 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.6 A3
+piano inicio=69 duracion=1 frecuencia=246.941651 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.6 B3
+piano inicio=72 duracion=3 frecuencia=261.625565 fuerza=0.6 volumen=-16.00 posicion=0.15   # c.7 C4
+piano inicio=75 duracion=3 frecuencia=261.625565 fuerza=0.6 volumen=-15.25 posicion=0.15   # c.7 C4
+piano inicio=78 duracion=3 frecuencia=261.625565 fuerza=0.6 volumen=-14.50 posicion=0.15   # c.7 C4
+piano inicio=81 duracion=3 frecuencia=311.126984 fuerza=0.6 volumen=-13.75 posicion=0.15   # c.7 Eb4
+piano inicio=84 duracion=3 frecuencia=293.664768 fuerza=0.6 volumen=-13.00 posicion=0.15   # c.8 D4
+piano inicio=87 duracion=3 frecuencia=349.228231 fuerza=0.6 volumen=-12.25 posicion=0.15   # c.8 F4
+piano inicio=90 duracion=3 frecuencia=349.228231 fuerza=0.6 volumen=-11.50 posicion=0.15   # c.8 F4
+piano inicio=93 duracion=1 frecuencia=329.627557 fuerza=0.6 volumen=-10.75 posicion=0.15   # c.8 E4
+
+# --- Bajo ---
+piano inicio=24 duracion=5 frecuencia=146.832384 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.3 D3
+piano inicio=29 duracion=1 frecuencia=110 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.3 A2
+piano inicio=30 duracion=3 frecuencia=164.813778 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.3 E3
+piano inicio=33 duracion=1 frecuencia=110 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.3 A2
+piano inicio=36 duracion=5 frecuencia=146.832384 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.4 D3
+piano inicio=41 duracion=1 frecuencia=146.832384 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.4 D3
+piano inicio=42 duracion=3 frecuencia=164.813778 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.4 E3
+piano inicio=45 duracion=1 frecuencia=110 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.4 A2
+piano inicio=48 duracion=1 frecuencia=146.832384 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.5 D3
+piano inicio=51 duracion=1 frecuencia=110 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.5 A2
+piano inicio=54 duracion=1 frecuencia=146.832384 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.5 D3
+piano inicio=57 duracion=1 frecuencia=130.812783 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.5 C3
+piano inicio=60 duracion=1 frecuencia=174.614116 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.6 F3
+piano inicio=63 duracion=1 frecuencia=164.813778 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.6 E3
+piano inicio=66 duracion=1 frecuencia=110 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.6 A2
+piano inicio=69 duracion=1 frecuencia=97.998859 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.6 G2
+piano inicio=72 duracion=3 frecuencia=130.812783 fuerza=0.7 volumen=-16.00 posicion=0.4   # c.7 C3
+piano inicio=75 duracion=3 frecuencia=233.081881 fuerza=0.7 volumen=-15.25 posicion=0.4   # c.7 Bb3
+piano inicio=78 duracion=3 frecuencia=220 fuerza=0.7 volumen=-14.50 posicion=0.4   # c.7 A3
+piano inicio=81 duracion=3 frecuencia=261.625565 fuerza=0.7 volumen=-13.75 posicion=0.4   # c.7 C4
+piano inicio=84 duracion=3 frecuencia=246.941651 fuerza=0.7 volumen=-13.00 posicion=0.4   # c.8 B3
+piano inicio=87 duracion=3 frecuencia=233.081881 fuerza=0.7 volumen=-12.25 posicion=0.4   # c.8 Bb3
+piano inicio=90 duracion=3 frecuencia=220 fuerza=0.7 volumen=-11.50 posicion=0.4   # c.8 A3
+piano inicio=93 duracion=1 frecuencia=220 fuerza=0.7 volumen=-10.75 posicion=0.4   # c.8 A3
+
+# --- Organo y bajos (pauta propia) ---
+piano inicio=24 duracion=2 frecuencia=146.832384 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.3 D3
+piano inicio=27 duracion=2 frecuencia=174.614116 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.3 F3
+piano inicio=30 duracion=2 frecuencia=164.813778 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.3 E3
+piano inicio=33 duracion=2 frecuencia=110 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.3 A2
+piano inicio=36 duracion=2 frecuencia=146.832384 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.4 D3
+piano inicio=39 duracion=2 frecuencia=174.614116 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.4 F3
+piano inicio=42 duracion=2 frecuencia=164.813778 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.4 E3
+piano inicio=45 duracion=2 frecuencia=110 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.4 A2
+piano inicio=48 duracion=2 frecuencia=146.832384 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.5 D3
+piano inicio=51 duracion=2 frecuencia=110 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.5 A2
+piano inicio=54 duracion=2 frecuencia=146.832384 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.5 D3
+piano inicio=57 duracion=2 frecuencia=130.812783 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.5 C3
+piano inicio=60 duracion=2 frecuencia=174.614116 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.6 F3
+piano inicio=63 duracion=2 frecuencia=164.813778 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.6 E3
+piano inicio=66 duracion=2 frecuencia=110 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.6 A2
+piano inicio=69 duracion=2 frecuencia=97.998859 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.6 G2
+piano inicio=72 duracion=2 frecuencia=130.812783 fuerza=0.7 volumen=-22.00 posicion=0.55   # c.7 C3
+piano inicio=75 duracion=2 frecuencia=233.081881 fuerza=0.7 volumen=-21.25 posicion=0.55   # c.7 Bb3
+piano inicio=78 duracion=2 frecuencia=220 fuerza=0.7 volumen=-20.50 posicion=0.55   # c.7 A3
+piano inicio=81 duracion=2 frecuencia=261.625565 fuerza=0.7 volumen=-19.75 posicion=0.55   # c.7 C4
+piano inicio=84 duracion=2 frecuencia=246.941651 fuerza=0.7 volumen=-19.00 posicion=0.55   # c.8 B3
+piano inicio=87 duracion=2 frecuencia=233.081881 fuerza=0.7 volumen=-18.25 posicion=0.55   # c.8 Bb3
+piano inicio=90 duracion=2 frecuencia=220 fuerza=0.7 volumen=-17.50 posicion=0.55   # c.8 A3
+piano inicio=93 duracion=2 frecuencia=110 fuerza=0.7 volumen=-16.75 posicion=0.55   # c.8 A2

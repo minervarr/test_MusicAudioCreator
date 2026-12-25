@@ -1,0 +1,5 @@
+NAVA 1
+# Oraculo del sinte digital (docs/28): valores de referencia en tests/data/oraculo_sinte.txt (instrumentos/sinte/oraculo.py)
+sinte inicio=0 duracion=1/2 frecuencia=440 onda=sierra voces=3 desafinar=12 abrir=0.5 brillo=0.3>0.9 brillo_tiempo=1/5 ligado=1/10 desde=330 vibrato=15 vibrato_frecuencia=5.5 vibrato_retraso=1/5 sub=-6 ataque=1/50 caida=1/10 sostenido=0.6 liberacion=1/10 volumen=-9 posicion=-0.2
+sinte inicio=1/4 duracion=3/10 frecuencia=1309/3 onda=pulso ancho=0.5>0.1 brillo=0.95 ataque=1/100 liberacion=1/20 volumen=-12 posicion=0.5
+sinte inicio=1/10 duracion=1/5 frecuencia=55 onda=seno ataque=1/20 caida=1/20 sostenido=0.5 liberacion=1/5 volumen=-6

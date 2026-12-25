@@ -1,0 +1,10 @@
+# H REALIZADO vs DISENADO (medido): ruido n=y-u frente a |H|^2 * P_e; DSD512/1024, ceros 100k, max|H|=1,3, amp 0,3
+tasa     orden forma    banda: medido | prediccion con H en polinomios (dif) | prediccion con H en secciones (dif), dB
+DSD512   5     directa  0-20k -142.4 | polin -142.4 (-0.00) | secc -142.4 (-0.00) | 20-50k -140.8 | polin -140.8 (-0.00) | secc -140.8 (-0.00) | 50-100k -137.2 | polin -137.2 (+0.00) | secc -137.2 (+0.00)
+DSD512   5     cascada  0-20k -142.4 | polin -142.4 (-0.00) | secc -142.4 (-0.00) | 20-50k -140.6 | polin -140.6 (-0.00) | secc -140.6 (-0.00) | 50-100k -137.4 | polin -137.4 (+0.00) | secc -137.4 (+0.00)
+DSD512   7     directa  0-20k -163.7 | polin -163.7 (-0.00) | secc -163.7 (+0.03) | 20-50k -165.4 | polin -165.4 (+0.02) | secc -165.4 (+0.05) | 50-100k -159.4 | polin -159.4 (+0.01) | secc -159.4 (+0.02)
+DSD512   7     cascada  0-20k -163.3 | polin -163.3 (-0.03) | secc -163.3 (-0.00) | 20-50k -165.7 | polin -165.7 (-0.03) | secc -165.7 (-0.00) | 50-100k -159.2 | polin -159.2 (-0.01) | secc -159.2 (+0.00)
+DSD1024  5     directa  0-20k -173.7 | polin -173.7 (-0.00) | secc -173.7 (-0.00) | 20-50k -173.6 | polin -173.6 (-0.00) | secc -173.6 (-0.00) | 50-100k -170.0 | polin -170.0 (+0.00) | secc -170.0 (+0.00)
+DSD1024  5     cascada  0-20k -173.7 | polin -173.7 (-0.00) | secc -173.7 (-0.00) | 20-50k -173.9 | polin -173.9 (-0.00) | secc -173.9 (-0.00) | 50-100k -170.4 | polin -170.4 (+0.00) | secc -170.4 (+0.00)
+DSD1024  7     directa  0-20k -187.5 | polin -187.0 (-0.55) | secc -207.0 (+19.45) | 20-50k -189.3 | polin -193.3 (+3.95) | secc -210.7 (+21.32) | 50-100k -186.9 | polin -190.4 (+3.51) | secc -204.2 (+17.33)
+DSD1024  7     cascada  0-20k -207.3 | polin -187.3 (-20.00) | secc -207.3 (-0.00) | 20-50k -210.7 | polin -193.3 (-17.40) | secc -210.7 (+0.00) | 50-100k -204.1 | polin -190.4 (-13.72) | secc -204.1 (+0.00)

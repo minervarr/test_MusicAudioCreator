@@ -1,0 +1,11 @@
+# E4 LARGO MEDIDO: DSD64 orden 7 ceros 20k max|H|=1,5 (como E2/E4 cortos), D=128; umbral |s|=60
+# M=8: 2^22 bits (1,5 s); M=32: 2^21 bits (0,74 s). Comparar con el lazo simple: a 0,45 aguanta 2^24 bits; a 0,50 cae en 3 de 6 senales
+M=8  amp 0.50: t13:ok dos:ok dc:ok | max|s|: 6.8 6.5 6.7
+M=8  amp 0.55: t13:ok dos:ok dc:ok | max|s|: 6.5 6.5 6.8
+M=8  amp 0.60: t13:ok dos:ok dc:CAE@1284828 | max|s|: 7.0 6.5 59.5
+M=8  amp 0.65: t13:CAE@246446 dos:ok dc:CAE@14426 | max|s|: 59.8 6.7 59.9
+M=32 amp 0.50: t13:ok dos:ok dc:ok | max|s|: 14.2 14.1 14.2
+M=32 amp 0.55: t13:ok dos:ok dc:ok | max|s|: 14.2 14.7 14.6
+M=32 amp 0.60: t13:ok dos:ok dc:ok | max|s|: 14.6 14.3 15.2
+M=32 amp 0.65: t13:ok dos:ok dc:ok | max|s|: 14.7 14.3 15.0
+M=32 amp 0.70: t13:ok dos:ok dc:CAE@1458897 | max|s|: 15.3 14.7 59.7

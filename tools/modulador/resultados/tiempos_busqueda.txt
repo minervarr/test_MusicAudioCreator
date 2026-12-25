@@ -1,0 +1,6 @@
+# TIEMPO MEDIDO (serie, un proceso), DSD64 orden 7 max|H|=1,3, 2^15 bits, amp 0,3. Lazo simple: 0.023 s
+M=1  D=32 : x2.7 
+M=8  D=32 : x17.3 
+M=8  D=128: x17.3 
+M=32 D=32 : x68.9 
+M=32 D=128: x68.2 

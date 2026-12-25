@@ -1,0 +1,8 @@
+# DIAGNOSTICO MEDIDO: DSD64 orden 7 ceros 20k, amp 0,5, 2^20 bits
+varianza del error: 0.4089 (modelo 1/3 = 0.3333)
+densidad de e en      0-  20000 Hz (sin el tono): 0.0804
+densidad de e en  20000- 100000 Hz (sin el tono): 0.0742
+densidad de e en 100000- 500000 Hz (sin el tono): 0.1124
+densidad de e en 500000-1411200 Hz (sin el tono): 0.5529
+tono en e: -15.3 dB re seno unidad
+ruido 0-20k predicho por |H|^2 * P_e: -148.4 dB (el medido en E2: -147.8 dB)

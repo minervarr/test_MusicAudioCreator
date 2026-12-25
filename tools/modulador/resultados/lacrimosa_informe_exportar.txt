@@ -1,0 +1,25 @@
+== v1.dsd128.dsf
+   DSD128: 5644800 Hz, 224004488 bits por canal (39.683 s), lazo de orden 7 en cascada, ceros hasta 20000 Hz, max|H| = 1.400, nucleo B-spline 3, aritmetica double (53 bits)
+   pasada de prueba de ganancia: 0.0 dB a -13.0 dB
+   ganancia 0.0 dB: el lazo cae en el bit 183895171 (32.578 s)
+   ganancia -0.5 dB: el lazo cae en el bit 191103864 (33.855 s)
+   ganancia -1.0 dB: el lazo cae en el bit 212200169 (37.592 s)
+   ganancia -1.5 dB: el lazo cae en el bit 212200278 (37.592 s)
+   ganancia -2.0 dB: el lazo cae en el bit 219147710 (38.823 s)
+   ganancia -2.5 dB: el lazo cae en el bit 219148317 (38.823 s)
+   pasada final a -4.0 dB, guardando los bits
+   lazo estable: max|s| = 1.04 (limite 60)
+   AVISO: ganancia constante declarada: -4.0 dB para TODA la pieza (el lazo de 1 bit solo es estable hasta ~50-55 % de la entrada). Reversible: multiplicar por 1.584893. No es normalizacion: no hay nivel objetivo y se conservan las proporciones.
+   ganancia constante declarada: -4.00 dB; tiempo de calculo 105.7 s
+== v1.pcm24-96000.wav
+   PCM entero 24, 96000 Hz, 3809601 cuadros (39.683 s), nucleo 0
+   pico de la funcion exportada: 0.945402 (-0.49 dBFS)
+   ganancia constante declarada: 0.00 dB; tiempo de calculo 0.5 s
+== v1.f64-192000.wav
+   PCM flotante 64, 192000 Hz, 7619201 cuadros (39.683 s), nucleo 0
+   AVISO: el calculo usa double (53 bits): el flotante de 64 bits lo guarda entero, pero no lleva mas informacion que esa
+   ganancia constante declarada: 0.00 dB; tiempo de calculo 0.7 s
+== v1.pcm32-384000.wav
+   PCM entero 32, 384000 Hz, 15238401 cuadros (39.683 s), nucleo 0
+   pico de la funcion exportada: 0.945402 (-0.49 dBFS)
+   ganancia constante declarada: 0.00 dB; tiempo de calculo 1.9 s

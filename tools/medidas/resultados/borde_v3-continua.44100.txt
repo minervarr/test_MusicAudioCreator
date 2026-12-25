@@ -1,0 +1,10 @@
+examples/lacrimosa/v3-continua.nava a 44100 Hz: 16 bloques de 32 muestras; ventana +-20000 muestras (y +-10000 para comprobar)
+referencia: pico en las muestras medidas 0.2208; diferencia entre las dos ventanas 4.72e-07 (-126.5 dBFS); peor cota de tramo 2.9e-16
+candidata                                         peor (dBFS)     rms (dBFS)   peor en la muestra
+A  hoy (nucleo 0, armonicos bajo fs/2)                  -99.7         -119.9   1598625 (36.2500 s)
+B  valor puntual, funcion completa sin banda            -67.1          -85.9   1699622 (38.5402 s)
+C1 B-spline 1, funcion completa                         -59.8          -77.2   1699641 (38.5406 s)
+C2 B-spline 2, funcion completa                         -53.6          -71.5   1699623 (38.5402 s)
+C3 B-spline 3, funcion completa                         -50.1          -68.1   1699623 (38.5402 s)
+C4 B-spline 4, funcion completa                         -47.7          -65.8   1699623 (38.5402 s)
+bloques: 18367 164479 716617 383785 992242 603090 1267867 822396 1598617 1041702 606367 1261008 937117 1480313 0 1699619
