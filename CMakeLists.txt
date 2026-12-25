@@ -1,24 +1,24 @@
-# test_MusicAudioCreator: tests, examples, oracles and measurement tools of NAVA (musicAudioCreator).
-# The program (library `nava`, tool `nava`) lives in the SIBLING repository src_MusicAudioCreator and the documentation in
-# doc_MusicAudioCreator. Nothing is nested; override the paths with the cache variables.
+# test-music-creator: tests, examples, oracles and measurement tools of NAVA (musicAudioCreator).
+# The program (library `nava`, tool `nava`) lives in the SIBLING repository src-music-creator and the documentation in
+# doc-music-creator. Nothing is nested; override the paths with the cache variables.
 #
-#   cmake -S test_MusicAudioCreator -B build -G Ninja && cmake --build build && ctest --test-dir build
+#   cmake -S test-music-creator -B build -G Ninja && cmake --build build && ctest --test-dir build
 cmake_minimum_required(VERSION 3.22)
 project(musicAudioCreator_tests VERSION 0.1.0 LANGUAGES CXX)
 
-set(MAC_SRC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../src_MusicAudioCreator" CACHE PATH
-    "Path of the NAVA program repository (src_MusicAudioCreator)")
-set(MAC_DOC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../doc_MusicAudioCreator" CACHE PATH
-    "Path of the NAVA documentation repository (doc_MusicAudioCreator)")
+set(MAC_SRC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../src-music-creator" CACHE PATH
+    "Path of the NAVA program repository (src-music-creator)")
+set(MAC_DOC_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../doc-music-creator" CACHE PATH
+    "Path of the NAVA documentation repository (doc-music-creator)")
 get_filename_component(MAC_SRC_DIR "${MAC_SRC_DIR}" ABSOLUTE BASE_DIR "${CMAKE_BINARY_DIR}")
 get_filename_component(MAC_DOC_DIR "${MAC_DOC_DIR}" ABSOLUTE BASE_DIR "${CMAKE_BINARY_DIR}")
 if(NOT EXISTS "${MAC_SRC_DIR}/CMakeLists.txt" OR NOT EXISTS "${MAC_SRC_DIR}/include/nava")
   message(FATAL_ERROR
-    "test_MusicAudioCreator: the program (src_MusicAudioCreator) was not found at '${MAC_SRC_DIR}'.\n"
-    "Place src_MusicAudioCreator next to test_MusicAudioCreator, or pass -DMAC_SRC_DIR=/path/to/src_MusicAudioCreator.")
+    "test-music-creator: the program (src-music-creator) was not found at '${MAC_SRC_DIR}'.\n"
+    "Place src-music-creator next to test-music-creator, or pass -DMAC_SRC_DIR=/path/to/src-music-creator.")
 endif()
 if(NOT EXISTS "${MAC_DOC_DIR}/docs")
-  message(WARNING "test_MusicAudioCreator: doc_MusicAudioCreator not found at '${MAC_DOC_DIR}' (no test needs it; pass -DMAC_DOC_DIR=... if you have it).")
+  message(WARNING "test-music-creator: doc-music-creator not found at '${MAC_DOC_DIR}' (no test needs it; pass -DMAC_DOC_DIR=... if you have it).")
 endif()
 
 set(CMAKE_CXX_STANDARD 23)
