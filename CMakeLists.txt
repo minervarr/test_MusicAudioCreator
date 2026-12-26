@@ -34,7 +34,7 @@ endif()
 # (as a subproject it builds only the libraries; the tool is added below with the same target name as in the original).
 add_subdirectory("${MAC_SRC_DIR}" "${CMAKE_CURRENT_BINARY_DIR}/program")
 
-add_executable(nava_tool "${MAC_SRC_DIR}/tools/nava/main.cc")
+add_executable(nava_tool tools/nava/main.cc)
 set_target_properties(nava_tool PROPERTIES OUTPUT_NAME nava)
 target_link_libraries(nava_tool PRIVATE nava)
 
